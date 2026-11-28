@@ -19,19 +19,19 @@
       {
         "kosulAlt": 0,
         "kosulUst": 30000,
-        "deger": 0.0325
+        "deger": 0.0308
       },
       {
         "kosulAlt": 30000,
         "kosulUst": 180000,
-        "deger": 0.0375
+        "deger": 0.0358
       },
       {
         "kosulAlt": 180000,
-        "deger": 0.0425
+        "deger": 0.0408
       }
     ],
-    "gecerlilikAyi": "2026-11"
+    "gecerlilikAyi": "2026-12"
   },
   "borcKapatmaKredisiAzamiVade": {
     "deger": [
@@ -56,5 +56,5 @@
     "deger": 0.3,
     "gecerlilikAyi": "2024-01"
   },
-  "sonGuncelleme": "2026-10-28T11:58:43.258Z"
+  "sonGuncelleme": "2026-11-28T14:55:57.119Z"
 }
